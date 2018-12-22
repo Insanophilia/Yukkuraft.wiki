@@ -1,0 +1,1 @@
+[戻る](https://github.com/Insanophilia/Yukkuraft/wiki)
