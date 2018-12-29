@@ -6,3 +6,4 @@ Minecraft MOD 作成の備忘録
 - [ブロックについて](https://github.com/Insanophilia/Yukkuraft/wiki/Block)
 - [エンティティについて](https://github.com/Insanophilia/Yukkuraft/wiki/Entity)
 - [ゆっくりについて](https://github.com/Insanophilia/Yukkuraft/wiki/Yukkuri)
+- [イベントについて](https://github.com/Insanophilia/Yukkuraft/wiki/Event)
